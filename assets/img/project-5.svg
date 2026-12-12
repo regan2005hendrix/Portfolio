@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+  <rect width="600" height="380" rx="28" fill="#061316"/>
+  <rect x="28" y="24" width="544" height="332" rx="20" fill="#0c2023" stroke="#3dd4a7" stroke-opacity="0.35"/>
+  <!-- Left extension controls -->
+  <rect x="52" y="48" width="168" height="284" rx="14" fill="#08181b"/>
+  <text x="72" y="80" font-family="sans-serif" font-size="13" font-weight="bold" fill="#baf7e4">READ EASIER</text>
+  <rect x="70" y="98" width="130" height="26" rx="8" fill="#3dd4a7" fill-opacity="0.28" stroke="#3dd4a7"/>
+  <text x="135" y="115" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffffff">Dyslexia Aid</text>
+  <!-- Color themes row -->
+  <circle cx="82" cy="154" r="10" fill="#f7f4eb"/>
+  <circle cx="110" cy="154" r="10" fill="#cfe8ff"/>
+  <circle cx="138" cy="154" r="10" fill="#ccebd9"/>
+  <circle cx="166" cy="154" r="10" fill="#f7d2df"/>
+  <rect x="70" y="182" width="130" height="10" rx="5" fill="#315e63"/>
+  <rect x="70" y="206" width="112" height="10" rx="5" fill="#315e63"/>
+  <rect x="70" y="236" width="130" height="28" rx="8" fill="#f5a9c4" fill-opacity="0.22" stroke="#f5a9c4"/>
+  <text x="135" y="254" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffd9e6">Read Aloud</text>
+  <!-- Right readable page with pointer guide -->
+  <rect x="238" y="48" width="310" height="284" rx="14" fill="#0f2629"/>
+  <rect x="262" y="76" width="190" height="14" rx="6" fill="#f2f2f5"/>
+  <rect x="262" y="112" width="256" height="10" rx="5" fill="#467a80"/>
+  <rect x="262" y="136" width="242" height="10" rx="5" fill="#467a80"/>
+  <!-- Highlighted pointer guide band -->
+  <rect x="252" y="164" width="282" height="36" rx="8" fill="#3dd4a7" fill-opacity="0.2" stroke="#3dd4a7"/>
+  <text x="268" y="187" font-family="sans-serif" font-size="12" fill="#e6fff8">Pointer Guide + Spacing</text>
+  <rect x="262" y="220" width="246" height="10" rx="5" fill="#467a80"/>
+  <rect x="262" y="244" width="210" height="10" rx="5" fill="#467a80"/>
+  <text x="262" y="294" font-family="sans-serif" font-size="11" fill="#7be0ad">Arial · Verdana · Georgia</text>
+</svg>

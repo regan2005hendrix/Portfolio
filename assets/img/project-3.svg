@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+  <rect width="600" height="380" rx="28" fill="#061316"/>
+  <rect x="28" y="24" width="544" height="332" rx="20" fill="#0c2023" stroke="#3dd4a7" stroke-opacity="0.35"/>
+  <!-- Header bar -->
+  <rect x="52" y="48" width="150" height="24" rx="8" fill="#3dd4a7" fill-opacity="0.85"/>
+  <text x="127" y="64" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">FASOO FOOD</text>
+  <rect x="388" y="48" width="160" height="24" rx="12" fill="#173026" stroke="#f5a9c4" stroke-opacity="0.65"/>
+  <text x="468" y="64" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#ffd9e6">Cloud Kitchens</text>
+  <!-- Dish showcase card -->
+  <rect x="52" y="96" width="204" height="236" rx="16" fill="#08181b" stroke="#1d4045"/>
+  <circle cx="154" cy="176" r="52" fill="#16363a" stroke="#f5a9c4" stroke-width="3"/>
+  <circle cx="154" cy="176" r="34" fill="#1d474b" stroke="#3dd4a7" stroke-width="2"/>
+  <circle cx="144" cy="168" r="7" fill="#f5a9c4"/>
+  <circle cx="166" cy="182" r="6" fill="#7be0ad"/>
+  <text x="154" y="258" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f2f2f5">Gourmet Menu</text>
+  <rect x="88" y="276" width="132" height="28" rx="14" fill="#3dd4a7" fill-opacity="0.22" stroke="#3dd4a7"/>
+  <text x="154" y="294" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#baf7e4">Order Now</text>
+  <!-- Order & delivery pipeline -->
+  <rect x="274" y="102" width="274" height="62" rx="12" fill="#132d31"/>
+  <text x="294" y="128" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f2f2f5">Razorpay + COD</text>
+  <text x="294" y="148" font-family="sans-serif" font-size="11" fill="#a8c7c2">Fast checkout &amp; Sanity coupons</text>
+  <rect x="274" y="178" width="274" height="62" rx="12" fill="#132d31"/>
+  <text x="294" y="204" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f2f2f5">Delivery Partner</text>
+  <text x="294" y="224" font-family="sans-serif" font-size="11" fill="#a8c7c2">Live location &amp; dispatch status</text>
+  <rect x="274" y="254" width="274" height="62" rx="12" fill="#132d31"/>
+  <text x="294" y="280" font-family="sans-serif" font-size="13" font-weight="bold" fill="#f2f2f5">Admin &amp; CMS</text>
+  <text x="294" y="300" font-family="sans-serif" font-size="11" fill="#a8c7c2">Supabase auth + Sanity Studio</text>
+</svg>

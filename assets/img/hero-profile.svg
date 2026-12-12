@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#3dd4a7" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#136e5a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#031012" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#112929"/>
+      <stop offset="100%" stop-color="#071416"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#94f5d6"/>
+      <stop offset="100%" stop-color="#1f9e7e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="260" cy="270" r="240" fill="url(#glow)"/>
+  <!-- Floating code rings -->
+  <circle cx="260" cy="250" r="175" fill="none" stroke="url(#rim)" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 10"/>
+  <circle cx="260" cy="250" r="205" fill="none" stroke="#3dd4a7" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Shoulders & hoodie/jacket -->
+  <path d="M90 610 C96 470, 155 412, 260 412 C365 412, 424 470, 430 610 Z" fill="url(#suit)" stroke="url(#rim)" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M195 422 L260 515 L325 422" fill="none" stroke="#3dd4a7" stroke-opacity="0.6" stroke-width="3"/>
+  <!-- Neck -->
+  <rect x="230" y="340" width="60" height="82" rx="28" fill="#10282b"/>
+  <!-- Head silhouette -->
+  <rect x="184" y="156" width="152" height="196" rx="74" fill="#0d2224" stroke="url(#rim)" stroke-width="2.5" stroke-opacity="0.6"/>
+  <!-- Stylized hair / visor accent -->
+  <path d="M180 225 C180 155, 228 124, 272 132 C318 140, 344 176, 338 228 C312 204, 240 202, 180 225 Z" fill="#17383a"/>
+  <!-- Glasses / HUD visor -->
+  <rect x="200" y="226" width="52" height="30" rx="8" fill="#0d0b18" stroke="#7ae8c7" stroke-width="2.2"/>
+  <rect x="268" y="226" width="52" height="30" rx="8" fill="#0d0b18" stroke="#7ae8c7" stroke-width="2.2"/>
+  <line x1="252" y1="240" x2="268" y2="240" stroke="#7ae8c7" stroke-width="2.2"/>
+  <!-- Terminal badge on chest -->
+  <rect x="218" y="518" width="84" height="34" rx="17" fill="#061517" stroke="#3dd4a7" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="260" y="540" text-anchor="middle" font-family="monospace" font-size="14" fill="#baf7e4">&lt;/&gt;</text>
+</svg>

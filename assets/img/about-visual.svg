@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 520">
+  <defs>
+    <radialGradient id="aglow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#3dd4a7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#031012" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2629"/>
+      <stop offset="100%" stop-color="#071416"/>
+    </linearGradient>
+  </defs>
+  <circle cx="230" cy="250" r="210" fill="url(#aglow)"/>
+  <!-- Stylized workspace card -->
+  <rect x="44" y="68" width="372" height="384" rx="34" fill="url(#card)" stroke="#3dd4a7" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Window chrome -->
+  <circle cx="80" cy="102" r="6" fill="#ff5f56"/>
+  <circle cx="102" cy="102" r="6" fill="#ffbd2e"/>
+  <circle cx="124" cy="102" r="6" fill="#27c93f"/>
+  <rect x="260" y="94" width="124" height="16" rx="8" fill="#231f3d"/>
+  <!-- Code lines -->
+  <rect x="78" y="142" width="140" height="12" rx="6" fill="#3dd4a7" fill-opacity="0.8"/>
+  <rect x="98" y="170" width="210" height="10" rx="5" fill="#315e63"/>
+  <rect x="98" y="194" width="170" height="10" rx="5" fill="#315e63"/>
+  <rect x="98" y="218" width="240" height="10" rx="5" fill="#6b52c9" fill-opacity="0.65"/>
+  <rect x="78" y="248" width="90" height="12" rx="6" fill="#3dd4a7" fill-opacity="0.5"/>
+  <!-- Mini architecture nodes -->
+  <rect x="78" y="290" width="92" height="58" rx="14" fill="#0a1c1e" stroke="#3dd4a7" stroke-opacity="0.5"/>
+  <rect x="184" y="290" width="92" height="58" rx="14" fill="#0a1c1e" stroke="#94f5d6" stroke-opacity="0.7"/>
+  <rect x="290" y="290" width="92" height="58" rx="14" fill="#0a1c1e" stroke="#3dd4a7" stroke-opacity="0.5"/>
+  <text x="124" y="324" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d9faf0">UI</text>
+  <text x="230" y="324" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d9faf0">API</text>
+  <text x="336" y="324" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#d9faf0">DB</text>
+  <!-- Bottom status bar -->
+  <rect x="78" y="378" width="304" height="40" rx="14" fill="#0b1e21" stroke="#3dd4a7" stroke-opacity="0.3"/>
+  <circle cx="102" cy="398" r="5" fill="#5ce6a0"/>
+  <rect x="118" y="393" width="120" height="10" rx="5" fill="#baf7e4" fill-opacity="0.55"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+  <rect width="600" height="380" rx="28" fill="#061316"/>
+  <rect x="28" y="24" width="544" height="332" rx="20" fill="#0c2023" stroke="#3dd4a7" stroke-opacity="0.35"/>
+  <rect x="52" y="48" width="210" height="22" rx="8" fill="#3dd4a7" fill-opacity="0.85"/>
+  <text x="64" y="64" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff">TABBY · BILL SPLITTER</text>
+  <!-- Split summary cards -->
+  <rect x="52" y="92" width="240" height="110" rx="14" fill="#132d31" stroke="#3dd4a7" stroke-opacity="0.25"/>
+  <text x="70" y="122" font-family="sans-serif" font-size="12" fill="#a8a3c4">Shared Trip Ledger</text>
+  <text x="70" y="162" font-family="sans-serif" font-size="28" font-weight="bold" fill="#f3f2f8">Quick Split</text>
+  <text x="70" y="186" font-family="sans-serif" font-size="11" fill="#7be0ad">Real-time balances &amp; links</text>
+  <!-- Member rows -->
+  <rect x="312" y="92" width="236" height="48" rx="12" fill="#132d31"/>
+  <circle cx="338" cy="116" r="13" fill="#3dd4a7"/>
+  <rect x="362" y="108" width="90" height="8" rx="4" fill="#d7d4ea"/>
+  <text x="530" y="121" text-anchor="end" font-family="monospace" font-size="12" fill="#7be0ad">Verified</text>
+  <rect x="312" y="152" width="236" height="48" rx="12" fill="#132d31"/>
+  <circle cx="338" cy="176" r="13" fill="#1c8f72"/>
+  <rect x="362" y="168" width="76" height="8" rx="4" fill="#d7d4ea"/>
+  <text x="530" y="181" text-anchor="end" font-family="monospace" font-size="12" fill="#f5a9c4">Pending</text>
+  <!-- Ledger bars -->
+  <rect x="52" y="222" width="496" height="108" rx="14" fill="#091a1d" stroke="#1d4045"/>
+  <rect x="76" y="276" width="60" height="34" rx="6" fill="#3dd4a7"/>
+  <rect x="156" y="254" width="60" height="56" rx="6" fill="#24ad8a"/>
+  <rect x="236" y="266" width="60" height="44" rx="6" fill="#f5a9c4"/>
+  <rect x="316" y="246" width="60" height="64" rx="6" fill="#3dd4a7"/>
+  <rect x="396" y="284" width="128" height="24" rx="12" fill="#3dd4a7" fill-opacity="0.25" stroke="#3dd4a7"/>
+  <text x="460" y="300" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fce4ed">Share Pay Link</text>
+</svg>

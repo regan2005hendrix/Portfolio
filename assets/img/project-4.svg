@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380">
+  <rect width="600" height="380" rx="28" fill="#061316"/>
+  <rect x="28" y="24" width="544" height="332" rx="20" fill="#0c2023" stroke="#3dd4a7" stroke-opacity="0.35"/>
+  <text x="54" y="64" font-family="sans-serif" font-size="14" font-weight="bold" fill="#baf7e4">DEVPULSE ANALYTICS</text>
+  <rect x="52" y="88" width="154" height="84" rx="14" fill="#132d31"/>
+  <text x="70" y="116" font-family="sans-serif" font-size="11" fill="#a8a3c4">P99 Latency</text>
+  <text x="70" y="150" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f3f2f8">42 ms</text>
+  <rect x="223" y="88" width="154" height="84" rx="14" fill="#132d31"/>
+  <text x="241" y="116" font-family="sans-serif" font-size="11" fill="#a8a3c4">Throughput</text>
+  <text x="241" y="150" font-family="sans-serif" font-size="24" font-weight="bold" fill="#7be0ad">14.2k/s</text>
+  <rect x="394" y="88" width="154" height="84" rx="14" fill="#132d31"/>
+  <text x="412" y="116" font-family="sans-serif" font-size="11" fill="#a8a3c4">Uptime</text>
+  <text x="412" y="150" font-family="sans-serif" font-size="24" font-weight="bold" fill="#f5a9c4">99.98%</text>
+  <rect x="52" y="190" width="496" height="140" rx="14" fill="#08181b" stroke="#1d4045"/>
+  <polyline points="74,292 146,264 218,274 290,224 362,240 434,208 518,220" fill="none" stroke="#3dd4a7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="290" cy="224" r="6" fill="#baf7e4"/>
+  <circle cx="434" cy="208" r="6" fill="#7be0ad"/>
+</svg>

@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regan Hendrix — Full Stack Developer Portfolio</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- REMIXICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" />
+
+  <!-- SWIPER CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <!-- PIXELATED GAME-STYLE AMBIENT BACKGROUND -->
+  <div class="bg-live bg-live--pixel" aria-hidden="true">
+    <canvas class="bg-live__canvas" id="ambient-bg"></canvas>
+
+    <!-- 3 unique roaming AI companions walking & bouncing behind UI components -->
+    <div class="ai-roamers" id="ai-roamers">
+      <div class="ai-roamer ai-roamer--openai" data-roamer="openai">
+        <img src="assets/img/ai-openai.svg" alt="" class="ai-roamer__sprite" />
+      </div>
+      <div class="ai-roamer ai-roamer--gemini" data-roamer="gemini">
+        <img src="assets/img/ai-gemini.svg" alt="" class="ai-roamer__sprite" />
+      </div>
+      <div class="ai-roamer ai-roamer--claude" data-roamer="claude">
+        <img src="assets/img/ai-claude.svg" alt="" class="ai-roamer__sprite" />
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="blob-animate"></div>
+    <nav class="nav container">
+      <a href="#" class="nav__logo">Regan Hendrix</a>
+
+      <div class="nav__menu">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">About Me</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main">
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor" aria-hidden="true"></div>
+
+    <!-- HOME -->
+    <section class="home section section-top section-two" id="home">
+      <div class="home__shadow"></div>
+      <div class="home__container container grid">
+        <div class="home__data">
+          <h3 class="home__greeting">Hello, I'm</h3>
+          <h1 class="home__name">
+            Regan <br />
+            Hendrix
+          </h1>
+        </div>
+
+        <div class="home__image">
+          <div class="blob-animate"></div>
+          <img src="assets/img/hero-profile.svg" alt="Developer avatar illustration" class="home__profile" />
+        </div>
+
+        <div class="home__info">
+          <h3 class="home__split">AI-Driven</h3>
+          <h2 class="home__profession-1">Full Stack</h2>
+          <h2 class="home__profession-2">Developer</h2>
+        </div>
+
+        <div class="home__social">
+          <a href="https://github.com/regan2005hendrix" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+            class="home__social-link">
+            <i class="ri-github-line"></i>
+          </a>
+          <a href="mailto:regan2005hendrix@gmail.com" aria-label="Email Regan Hendrix" class="home__social-link">
+            <i class="ri-mail-line"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/regan-hendriques" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn" class="home__social-link">
+            <i class="ri-linkedin-fill"></i>
+          </a>
+        </div>
+
+        <a
+          href="assets/resume.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="home__cv"
+        >
+          Resume <i class="ri-file-list-2-line"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__shadow"></div>
+
+      <div class="about__container container grid">
+        <div class="about__data">
+          <h2 class="section__title">
+            <span>Creativity</span>
+            <br />
+            Meets Engineering
+          </h2>
+          <p class="about__description">
+            I'm <b>Regan Hendrix</b>, a Full Stack Developer from
+            <b>Mumbai</b> focused on turning real-world problems into fast,
+            accessible web experiences—combining clean frontend interfaces,
+            reliable backend APIs, and thoughtful user-centered design.
+          </p>
+
+          <a href="assets/resume.html" target="_blank" rel="noopener noreferrer" class="button">
+            Resume <i class="ri-file-list-2-line"></i>
+          </a>
+        </div>
+
+        <div class="about__image">
+          <div class="blob-animate"></div>
+          <div class="blob-animate"></div>
+          <img src="assets/img/about-visual.svg" alt="Code architecture illustration" class="about__profile" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+      <h2 class="section__title">
+        Featured <br />
+        <span>Projects</span>
+      </h2>
+
+      <div class="projects__container container grid">
+          <div class="projects__swiper swiper">
+            <div class="swiper-wrapper">
+              <article class="projects__card swiper-slide">
+                <div class="blob"></div>
+                <div class="projects__number">
+                  <h1>01</h1>
+                  <h3>AI / RAG</h3>
+                </div>
+                <div class="projects__data">
+                  <h2 class="projects__title">DocuCite</h2>
+                  <p class="projects__subtitle">Python, FastAPI, React, Vite, Supabase pgvector</p>
+                  <p class="projects__description">
+                    Multi-user grounded RAG workspace where users upload PDF,
+                    Excel, CSV, Word, TXT, and Markdown files to ask questions
+                    with exact clickable row-level and excerpt citations.
+                  </p>
+                  <div class="projects__links">
+                    <a href="https://docucite-rag.vercel.app/" target="_blank" rel="noopener noreferrer"
+                      class="projects__repo-link">
+                      Live App <i class="ri-external-link-line"></i>
+                    </a>
+                    <a href="https://github.com/regan2005hendrix/DOCUCITE" target="_blank" rel="noopener noreferrer"
+                      class="projects__repo-link">
+                      GitHub <i class="ri-github-line"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="projects__image">
+                  <img src="assets/img/project-docucite.png" alt="DocuCite live RAG workspace screenshot"
+                    class="projects__img" />
+                  <a href="https://docucite-rag.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    class="projects__hover-url">
+                    docucite-rag.vercel.app <i class="ri-arrow-right-up-long-line"></i>
+                  </a>
+                  <a href="https://docucite-rag.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Open DocuCite live app" class="projects__button">
+                    <i class="ri-arrow-right-up-long-line"></i>
+                  </a>
+                </div>
+            </article>
+
+            <article class="projects__card swiper-slide">
+              <div class="blob"></div>
+              <div class="projects__number">
+                <h1>02</h1>
+                <h3>Food Delivery</h3>
+              </div>
+              <div class="projects__data">
+                <h2 class="projects__title">FASOO</h2>
+                <p class="projects__subtitle">Next.js 16, React 19, TypeScript, Supabase, Sanity</p>
+                <p class="projects__description">
+                  Gourmet cloud kitchens and on-demand food delivery platform
+                  featuring storefront ordering, Razorpay &amp; Cash on
+                  Delivery checkout, delivery partner workflows, and Sanity CMS.
+                </p>
+                <div class="projects__links">
+                  <a href="https://fasoofood.vercel.app/" target="_blank" rel="noopener noreferrer"
+                    class="projects__repo-link">
+                    Live App <i class="ri-external-link-line"></i>
+                  </a>
+                  <a href="https://github.com/regan2005hendrix/FASOO" target="_blank" rel="noopener noreferrer"
+                    class="projects__repo-link">
+                    GitHub <i class="ri-github-line"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="projects__image">
+                <img src="assets/img/project-fasoo.jpg" alt="FASOO live food delivery website screenshot"
+                  class="projects__img" />
+                <a href="https://fasoofood.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  class="projects__hover-url">
+                  fasoofood.vercel.app <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+                <a href="https://fasoofood.vercel.app/" target="_blank" rel="noopener noreferrer"
+                  aria-label="Open FASOO live app" class="projects__button">
+                  <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+              </div>
+          </article>
+
+          <article class="projects__card swiper-slide">
+            <div class="blob"></div>
+            <div class="projects__number">
+              <h1>03</h1>
+              <h3>FinTech / Utility</h3>
+            </div>
+            <div class="projects__data">
+              <h2 class="projects__title">Bill Splitter</h2>
+              <p class="projects__subtitle">JavaScript, HTML5, CSS3, Firebase &amp; Firestore</p>
+              <p class="projects__description">
+                Expense splitter (Tabby) with Quick Split and
+                Firebase-backed shared trip ledgers, real-time balances, and
+                shareable payment verification links.
+              </p>
+              <div class="projects__links">
+                <a href="https://bill-splitter-one-chi.vercel.app" target="_blank" rel="noopener noreferrer"
+                  class="projects__repo-link">
+                  Live App <i class="ri-external-link-line"></i>
+                </a>
+                <a href="https://github.com/regan2005hendrix/BILL-SPLITTER" target="_blank" rel="noopener noreferrer"
+                  class="projects__repo-link">
+                  GitHub <i class="ri-github-line"></i>
+                </a>
+              </div>
+            </div>
+            <div class="projects__image">
+              <img src="assets/img/project-billsplitter.png" alt="Bill Splitter Tabby live web app screenshot"
+                class="projects__img" />
+              <a href="https://bill-splitter-one-chi.vercel.app" target="_blank" rel="noopener noreferrer"
+                class="projects__hover-url">
+                bill-splitter-one-chi.vercel.app <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://bill-splitter-one-chi.vercel.app" target="_blank" rel="noopener noreferrer"
+                aria-label="Open Bill Splitter live app" class="projects__button">
+                <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+            </div>
+        </article>
+
+        <article class="projects__card swiper-slide">
+          <div class="blob"></div>
+          <div class="projects__number">
+            <h1>04</h1>
+            <h3>Productivity</h3>
+          </div>
+          <div class="projects__data">
+            <h2 class="projects__title">Task Tracker</h2>
+            <p class="projects__subtitle">JavaScript, PL/pgSQL, Google OAuth, CSS3</p>
+            <p class="projects__description">
+              Task, complaint, and meeting tracker for housing societies,
+              clubs, and small teams with Google sign-in, deadlines, photo
+              evidence, and assignee handoffs.
+            </p>
+            <div class="projects__links">
+              <a href="https://tasktracker-workspace.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="projects__repo-link">
+                Live App <i class="ri-external-link-line"></i>
+              </a>
+              <a href="https://github.com/regan2005hendrix/TASK-TRACKER" target="_blank" rel="noopener noreferrer"
+                class="projects__repo-link">
+                GitHub <i class="ri-github-line"></i>
+              </a>
+            </div>
+          </div>
+          <div class="projects__image">
+            <img src="assets/img/project-tasktracker.png" alt="Task Tracker live web app screenshot"
+              class="projects__img" />
+            <a href="https://tasktracker-workspace.vercel.app/" target="_blank" rel="noopener noreferrer"
+              class="projects__hover-url">
+              tasktracker-workspace.vercel.app <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+            <a href="https://tasktracker-workspace.vercel.app/" target="_blank" rel="noopener noreferrer"
+              aria-label="Open Task Tracker live app" class="projects__button">
+              <i class="ri-arrow-right-up-long-line"></i>
+            </a>
+          </div>
+      </article>
+
+      <article class="projects__card swiper-slide">
+        <div class="blob"></div>
+        <div class="projects__number">
+          <h1>05</h1>
+          <h3>FinTech</h3>
+        </div>
+        <div class="projects__data">
+          <h2 class="projects__title">
+            MoneyQuick <br />
+            Loan Readiness
+          </h2>
+          <p class="projects__subtitle">TypeScript, React 19, Express 5, Supabase, Firebase</p>
+          <p class="projects__description">
+            Digital lending portal and loan tracker helping borrowers
+            assess loan readiness, submit documents, and track
+            application progress end to end.
+          </p>
+          <div class="projects__links">
+            <a href="https://moneyquick-loan-readiness.vercel.app" target="_blank" rel="noopener noreferrer"
+              class="projects__repo-link">
+              Live App <i class="ri-external-link-line"></i>
+            </a>
+            <a href="https://github.com/regan2005hendrix/moneyquick-loan-readiness" target="_blank"
+              rel="noopener noreferrer" class="projects__repo-link">
+              GitHub <i class="ri-github-line"></i>
+            </a>
+          </div>
+        </div>
+        <div class="projects__image">
+          <img src="assets/img/project-moneyquick.png" alt="MoneyQuick Loan Readiness live website screenshot"
+            class="projects__img" />
+          <a href="https://moneyquick-loan-readiness.vercel.app" target="_blank" rel="noopener noreferrer"
+            class="projects__hover-url">
+            moneyquick-loan-readiness.vercel.app <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+          <a href="https://moneyquick-loan-readiness.vercel.app" target="_blank" rel="noopener noreferrer"
+            aria-label="Open MoneyQuick Loan Readiness live app" class="projects__button">
+            <i class="ri-arrow-right-up-long-line"></i>
+          </a>
+        </div>
+    </article>
+
+    <article class="projects__card swiper-slide">
+      <div class="blob"></div>
+      <div class="projects__number">
+        <h1>06</h1>
+        <h3>Accessibility</h3>
+      </div>
+      <div class="projects__data">
+        <h2 class="projects__title">Read Easier</h2>
+        <p class="projects__subtitle">JavaScript, Chrome Extension, HTML5, Read Aloud</p>
+        <p class="projects__description">
+          Free Chrome accessibility extension built for people with
+          dyslexia and readers facing dense web text—offering color
+          themes, spacing controls, pointer guide, and read aloud.
+        </p>
+        <div class="projects__links">
+          <a href="https://read-easier.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer"
+            class="projects__repo-link">
+            Live Site <i class="ri-external-link-line"></i>
+          </a>
+          <a href="https://github.com/regan2005hendrix/Read-Easier" target="_blank" rel="noopener noreferrer"
+            class="projects__repo-link">
+            GitHub <i class="ri-github-line"></i>
+          </a>
+        </div>
+      </div>
+      <div class="projects__image">
+        <img src="assets/img/project-readeasier.png" alt="Read Easier live website screenshot" class="projects__img" />
+        <a href="https://read-easier.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer"
+          class="projects__hover-url">
+          read-easier.mysticchalet8.chatgpt.site <i class="ri-arrow-right-up-long-line"></i>
+        </a>
+        <a href="https://read-easier.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer"
+          aria-label="Open Read Easier website" class="projects__button">
+          <i class="ri-arrow-right-up-long-line"></i>
+        </a>
+      </div>
+    </article>
+    </div>
+
+    <div class="swiper-pagination"></div>
+    </div>
+    </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work section" id="work">
+      <h2 class="section__title">
+        <span>My Work</span>
+        <br />
+        &amp; Shipped Apps
+      </h2>
+
+      <div class="work__container container grid">
+        <div class="work__tabs">
+          <button type="button" class="work__button work-active" data-target="#experience">
+            Experience <i class="ri-briefcase-3-line"></i>
+          </button>
+
+          <button type="button" class="work__button" data-target="#deployments">
+            Live Builds <i class="ri-rocket-line"></i>
+          </button>
+        </div>
+
+        <div class="work__area">
+          <div class="work__line"></div>
+
+          <!-- Experience -->
+          <div class="work__content work-active" data-content id="experience">
+            <div class="work__card">
+              <div class="work__data">
+                <div>
+                  <h3 class="work__title">Intern</h3>
+                  <h4 class="work__subtitle">Mumbai</h4>
+                </div>
+                <span class="work__year">2026</span>
+              </div>
+
+              <p class="work__description">
+                Worked on content managing, Shopify storefronts, and frontend
+                development—gaining hands-on knowledge of frontend
+                technologies, how modern web architectures work in practice,
+                and real-world content workflows.
+              </p>
+            </div>
+          </div>
+
+          <!-- Live Builds (one by one based on GitHub activity) -->
+        <div class="work__content" data-content id="deployments">
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">Read Easier</h3>
+                <h4 class="work__subtitle">Chrome Extension · Accessibility</h4>
+              </div>
+              <span class="work__year">Dec 2026</span>
+            </div>
+
+            <p class="work__description">
+              Built for people with dyslexia and readers facing dense web
+              text—adjusts page colors, typography, spacing, pointer reading
+              guide, and read-aloud speech in place.
+            </p>
+          </div>
+
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">Task Tracker</h3>
+                <h4 class="work__subtitle">JavaScript · PL/pgSQL · OAuth</h4>
+              </div>
+              <span class="work__year">Nov – Dec 2026</span>
+            </div>
+
+            <p class="work__description">
+              Task, complaint, and meeting tracker for housing societies,
+              clubs, and small teams with Google sign-in, deadlines, photo
+              evidence, and verification before closing issues.
+            </p>
+          </div>
+
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">DocuCite</h3>
+                <h4 class="work__subtitle">Python · FastAPI · React · pgvector</h4>
+              </div>
+              <span class="work__year">Nov – Dec 2026</span>
+            </div>
+
+            <p class="work__description">
+              Multi-user grounded RAG workspace that parses PDF, Excel, CSV,
+              Word, TXT, and Markdown files and answers queries with
+              clickable row-level and excerpt citations.
+            </p>
+          </div>
+
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">FASOO</h3>
+                <h4 class="work__subtitle">Next.js 16 · Supabase · Sanity CMS</h4>
+              </div>
+              <span class="work__year">Nov – Dec 2026</span>
+            </div>
+
+            <p class="work__description">
+              Gourmet cloud kitchens and on-demand food delivery platform
+              with fast menu browsing, Razorpay &amp; COD checkout, delivery
+              partner tracking, and admin CMS operations.
+            </p>
+          </div>
+
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">Bill Splitter (Tabby)</h3>
+                <h4 class="work__subtitle">JavaScript · Firebase &amp; Firestore</h4>
+              </div>
+              <span class="work__year">2026</span>
+            </div>
+
+            <p class="work__description">
+              Expense splitter offering local Quick Split and
+              Firebase-backed shared trip ledgers with real-time balances and
+              shareable payment confirmation links.
+            </p>
+          </div>
+
+          <div class="work__card">
+            <div class="work__data">
+              <div>
+                <h3 class="work__title">MoneyQuick Loan Readiness</h3>
+                <h4 class="work__subtitle">TypeScript · React 19 · Express 5</h4>
+              </div>
+              <span class="work__year">Sep – Dec 2026</span>
+            </div>
+
+            <p class="work__description">
+              Digital lending readiness portal and borrower loan tracker
+              with document uploads, eligibility guidance, and client-server
+              status updates.
+            </p>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <h2 class="section__title">What I <span>Offer</span></h2>
+
+      <div class="services__container container grid">
+        <div class="services__card services__close">
+          <div class="blob"></div>
+
+          <div class="services__data">
+            <h2 class="services__title">Development Skills</h2>
+            <p class="services__description">
+              My daily coding and most-used languages for building full-stack
+              web apps—TypeScript, JavaScript, Python, HTML5, CSS3, React,
+              Next.js, Supabase, and Firebase.
+            </p>
+          </div>
+
+          <div class="services__info">
+            <h3 class="services__subtitle">Daily Stack &amp; Languages</h3>
+
+            <ul class="services__skills">
+              <li class="services__skill">TypeScript</li>
+              <li class="services__skill">JavaScript</li>
+              <li class="services__skill">Python</li>
+              <li class="services__skill">HTML5</li>
+              <li class="services__skill">CSS3</li>
+              <li class="services__skill">React 19</li>
+              <li class="services__skill">Next.js 16</li>
+              <li class="services__skill">Tailwind CSS</li>
+              <li class="services__skill">FastAPI</li>
+              <li class="services__skill">Express 5</li>
+              <li class="services__skill">Supabase &amp; pgvector</li>
+              <li class="services__skill">Firebase</li>
+            </ul>
+          </div>
+
+          <button type="button" class="services__button" aria-label="Toggle Development Skills" aria-expanded="false">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </div>
+
+        <div class="services__card services__close">
+          <div class="blob blob-2"></div>
+
+          <div class="services__data">
+            <h2 class="services__title">Tools &amp; Workflow</h2>
+            <p class="services__description">
+              My day-to-day AI and development tools I use to build, debug,
+              and ship projects—Codex, Claude, Antigravity, VS Code, Git &amp;
+              GitHub, and Vercel.
+            </p>
+          </div>
+
+          <div class="services__info">
+            <h3 class="services__subtitle">Day-to-Day Toolbox</h3>
+
+            <ul class="services__skills">
+              <li class="services__skill">Codex</li>
+              <li class="services__skill">Claude</li>
+              <li class="services__skill">Antigravity</li>
+              <li class="services__skill">VS Code</li>
+              <li class="services__skill">Git &amp; GitHub</li>
+              <li class="services__skill">Vercel</li>
+              <li class="services__skill">Shopify</li>
+              <li class="services__skill">Sanity CMS</li>
+              <li class="services__skill">Vite</li>
+            </ul>
+          </div>
+
+          <button type="button" class="services__button" aria-label="Toggle Tools and Workflow" aria-expanded="false">
+            <i class="ri-arrow-down-s-line"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATES -->
+    <section class="testimonials achievements section" id="achievements">
+      <h2 class="section__title">
+        <span>Certificates &amp;</span>
+        <br />
+        Achievements
+      </h2>
+
+      <div class="achievements__container container grid">
+        <article class="achievements__card">
+          <div class="blob"></div>
+          <div class="achievements__data">
+            <img src="assets/img/testimonial-1.svg" alt="Certificate badge icon" class="testimonials__img" />
+            <span class="achievements__badge">Certificate Slot 01</span>
+            <h3 class="achievements__title">Add Your Certificate Title</h3>
+            <p class="achievements__issuer">Issued By · Organization / Platform</p>
+            <p class="achievements__desc">
+              Ready for what the certificate was awarded for (share your
+              certificate names and issuers to populate here).
+            </p>
+          </div>
+        </article>
+
+        <article class="achievements__card">
+          <div class="blob"></div>
+          <div class="achievements__data">
+            <img src="assets/img/testimonial-2.svg" alt="Certificate badge icon" class="testimonials__img" />
+            <span class="achievements__badge">Certificate Slot 02</span>
+            <h3 class="achievements__title">Add Your Certificate Title</h3>
+            <p class="achievements__issuer">Issued By · Organization / Platform</p>
+            <p class="achievements__desc">
+              Ready for the skill, course, or hackathon recognition this
+              certificate was awarded for.
+            </p>
+          </div>
+        </article>
+
+        <article class="achievements__card">
+          <div class="blob"></div>
+          <div class="achievements__data">
+            <img src="assets/img/testimonial-3.svg" alt="Achievement milestone icon" class="testimonials__img" />
+            <span class="achievements__badge">Shipped Milestone</span>
+            <h3 class="achievements__title">FASOO 1-Month Build</h3>
+            <p class="achievements__issuer">Nov – Dec 2026 · Full-Stack Platform</p>
+            <p class="achievements__desc">
+              Completed a full-stack gourmet food delivery platform with
+              ordering, Sanity CMS, Razorpay + COD, and partner delivery
+              workflows in one month.
+            </p>
+          </div>
+        </article>
+
+        <article class="achievements__card">
+          <div class="blob"></div>
+          <div class="achievements__data">
+            <img src="assets/img/testimonial-4.svg" alt="Achievement milestone icon" class="testimonials__img" />
+            <span class="achievements__badge">OpenAI x Geek</span>
+            <h3 class="achievements__title">Task Tracker &amp; RAG Builds</h3>
+            <p class="achievements__issuer">github.com/regan2005hendrix</p>
+            <p class="achievements__desc">
+              Built community and accessibility software—Task Tracker for
+              teams, DocuCite Grounded RAG, and Read Easier for dyslexia
+              support.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT & PROJECT CTA -->
+    <section class="contact section" id="contact">
+      <div class="contact__container container grid">
+        <div class="contact__cta-box">
+          <h2 class="section__title">
+            Want Your Projects to Look <br />
+            <span>Realistic &amp; Better?</span>
+          </h2>
+          <p class="contact__description">
+            Let's build something fast, practical, and production-ready. Reach
+            out directly by email and tell me about your idea.
+          </p>
+        </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT & PROJECT CTA -->
+    <section class="contact section" id="contact">
+      <div class="contact__container container grid">
+        <div class="contact__cta-box">
+          <h2 class="section__title">
+            Want Your Projects to Look <br />
+            <span>Realistic &amp; Better?</span>
+          </h2>
+          <p class="contact__description">
+            Let's build something fast, practical, and production-ready. Reach
+            out directly by email and tell me about your idea.
+          </p>
+          <div class="contact__cta-actions">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=regan2005hendrix@gmail.com&su=Hi%2C%20I%20want%20to%20know%20more%20and%20build%20a%20project%20with%20you&body=Hi%20Regan%2C%0A%0AI%20visited%20your%20portfolio%20and%20would%20love%20to%20know%20more%20and%20build%20a%20project%20with%20you.%0A%0AProject%20idea%3A%20"
+              target="_blank" rel="noopener noreferrer" class="button" id="email-me-cta">
+              Email Me (Gmail) <i class="ri-mail-send-line"></i>
+            </a>
+            <button type="button" class="contact__button button button--ghost" id="contact-btn">
+              <span class="contact__btn-label">Copy Email</span>
+              <i class="ri-file-copy-line" id="contact-icon"></i>
+              <span class="contact__email" id="contact-email">regan2005hendrix@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact__content contact__content--two grid">
+          <div class="contact__info grid">
+            <div>
+              <h3 class="contact__title">Email</h3>
+              <address class="contact__address">
+                <a href="mailto:regan2005hendrix@gmail.com" class="contact__link">
+                  regan2005hendrix@gmail.com
+                </a>
+              </address>
+            </div>
+
+            <div>
+              <h3 class="contact__title">Location &amp; Profiles</h3>
+              <address class="contact__address">Mumbai, India</address>
+              <div class="contact__links contact__links--inline">
+                <a href="https://github.com/regan2005hendrix" target="_blank" rel="noopener noreferrer"
+                  class="contact__link">
+                  GitHub <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/regan-hendriques" target="_blank" rel="noopener noreferrer"
+                  class="contact__link">
+                  LinkedIn <i class="ri-arrow-right-up-long-line"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__projects">
+            <h3 class="contact__title">All Projects</h3>
+
+            <div class="contact__links contact__links--projects">
+              <a href="https://docucite-rag.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="contact__link">
+                DocuCite <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://fasoofood.vercel.app/" target="_blank" rel="noopener noreferrer" class="contact__link">
+                FASOO <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://bill-splitter-one-chi.vercel.app" target="_blank" rel="noopener noreferrer"
+                class="contact__link">
+                Bill Splitter <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://tasktracker-workspace.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="contact__link">
+                Task Tracker <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://moneyquick-loan-readiness.vercel.app" target="_blank" rel="noopener noreferrer"
+                class="contact__link">
+                MoneyQuick <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+              <a href="https://read-easier.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer"
+                class="contact__link">
+                Read Easier <i class="ri-arrow-right-up-long-line"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer grid">
+    <div class="blob-animate"></div>
+
+    <div class="footer__copy">
+      All Rights Reserved By <span>Regan Hendrix</span>
+    </div>
+
+    <div class="footer__year">
+      &#169; <span id="footer-year">2026</span>
+    </div>
+  </footer>
+
+  <!-- SCROLLREVEAL -->
+  <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+
+  <!-- ANIME JS -->
+  <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+
+  <!-- SWIPER JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- MAIN JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
