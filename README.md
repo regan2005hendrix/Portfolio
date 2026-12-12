@@ -22,7 +22,6 @@ Personal portfolio website for **Regan Hendrix**, built with vanilla HTML, CSS, 
 | **Task Tracker** | JavaScript, PL/pgSQL, Google OAuth | [tasktracker-workspace.vercel.app](https://tasktracker-workspace.vercel.app/) | [TASK-TRACKER](https://github.com/regan2005hendrix/TASK-TRACKER) |
 | **MoneyQuick Loan Readiness** | TypeScript, React 19, Express 5 | [moneyquick-loan-readiness.vercel.app](https://moneyquick-loan-readiness.vercel.app) | [moneyquick-loan-readiness](https://github.com/regan2005hendrix/moneyquick-loan-readiness) |
 | **Read Easier** | Chrome Extension, JavaScript | [read-easier.mysticchalet8.chatgpt.site](https://read-easier.mysticchalet8.chatgpt.site/) | [Read-Easier](https://github.com/regan2005hendrix/Read-Easier) |
-| **OZONE & BREEZE** | HTML5, CSS3, JavaScript, Canvas | [Interactive real estate experience](https://ozone-new-york-412.mysticchalet8.chatgpt.site/) | — |
 
 ## Project Structure
 
