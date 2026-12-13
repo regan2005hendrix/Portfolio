@@ -1010,3 +1010,49 @@ if (typeof ScrollReveal !== "undefined") {
   sr.reveal(".about__data", { origin: "left" });
   sr.reveal(".about__image", { origin: "right" });
 }
+
+/*=============== CERTIFICATE MODAL VIEWER ===============*/
+const certModal = document.getElementById("cert-modal");
+const certModalImg = document.getElementById("cert-modal-img");
+const certModalTitle = document.getElementById("cert-modal-title");
+const certModalLink = document.getElementById("cert-modal-link");
+const certTriggers = document.querySelectorAll("[data-cert-modal]");
+
+if (certModal && certModalImg && certTriggers.length) {
+  const openCertModal = (src, title, alt) => {
+    certModalImg.src = src;
+    certModalImg.alt = alt || title;
+    if (certModalTitle) certModalTitle.textContent = title;
+    if (certModalLink) certModalLink.href = src;
+    certModal.classList.add("is-open");
+    certModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeCertModal = () => {
+    certModal.classList.remove("is-open");
+    certModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+
+  certTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const src = trigger.getAttribute("href");
+      const title = trigger.dataset.certTitle || "Certificate";
+      const img = trigger.querySelector("img");
+      openCertModal(src, title, img?.alt || title);
+    });
+  });
+
+  certModal.querySelectorAll("[data-cert-close]").forEach((el) => {
+    el.addEventListener("click", closeCertModal);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && certModal.classList.contains("is-open")) {
+      closeCertModal();
+    }
+  });
+}

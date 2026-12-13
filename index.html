@@ -675,19 +675,28 @@
       </h2>
 
       <div class="achievements__container container grid">
-        <article class="achievements__card">
+        <a href="assets/img/cert-openai-gfg.jpg" target="_blank" rel="noopener noreferrer"
+          class="achievements__card achievements__card--clickable" data-cert-modal
+          data-cert-title="OpenAI x GeeksforGeeks — Build with Codex">
           <div class="blob"></div>
           <div class="achievements__data">
-            <img src="assets/img/testimonial-1.svg" alt="Certificate badge icon" class="testimonials__img" />
-            <span class="achievements__badge">Certificate Slot 01</span>
-            <h3 class="achievements__title">Add Your Certificate Title</h3>
-            <p class="achievements__issuer">Issued By · Organization / Platform</p>
+            <div class="achievements__thumb">
+              <img src="assets/img/cert-openai-gfg.jpg"
+                alt="OpenAI x GeeksforGeeks Certificate of Completion for Build with Codex"
+                class="achievements__preview" />
+            </div>
+            <span class="achievements__badge">OpenAI x GeeksforGeeks</span>
+            <h3 class="achievements__title">Build with Codex</h3>
+            <p class="achievements__issuer">Certificate of Completion · Signed by Sandeep Jain</p>
             <p class="achievements__desc">
-              Ready for what the certificate was awarded for (share your
-              certificate names and issuers to populate here).
+              Took part in Build with Codex, organised by GeeksforGeeks, and
+              built a project using Codex.
             </p>
+            <span class="achievements__cta">
+              View Certificate <i class="ri-eye-line"></i>
+            </span>
           </div>
-        </article>
+        </a>
 
         <article class="achievements__card">
           <div class="blob"></div>
@@ -706,29 +715,14 @@
         <article class="achievements__card">
           <div class="blob"></div>
           <div class="achievements__data">
-            <img src="assets/img/testimonial-3.svg" alt="Achievement milestone icon" class="testimonials__img" />
-            <span class="achievements__badge">Shipped Milestone</span>
+            <img src="assets/img/testimonial-3.svg" alt="Achievement icon" class="testimonials__img" />
+            <span class="achievements__badge">Achievement</span>
             <h3 class="achievements__title">FASOO 1-Month Build</h3>
             <p class="achievements__issuer">Nov – Dec 2026 · Full-Stack Platform</p>
             <p class="achievements__desc">
               Completed a full-stack gourmet food delivery platform with
               ordering, Sanity CMS, Razorpay + COD, and partner delivery
               workflows in one month.
-            </p>
-          </div>
-        </article>
-
-        <article class="achievements__card">
-          <div class="blob"></div>
-          <div class="achievements__data">
-            <img src="assets/img/testimonial-4.svg" alt="Achievement milestone icon" class="testimonials__img" />
-            <span class="achievements__badge">OpenAI x Geek</span>
-            <h3 class="achievements__title">Task Tracker &amp; RAG Builds</h3>
-            <p class="achievements__issuer">github.com/regan2005hendrix</p>
-            <p class="achievements__desc">
-              Built community and accessibility software—Task Tracker for
-              teams, DocuCite Grounded RAG, and Read Easier for dyslexia
-              support.
             </p>
           </div>
         </article>
@@ -837,6 +831,29 @@
       &#169; <span id="footer-year">2026</span>
     </div>
   </footer>
+
+  <!-- CERTIFICATE MODAL -->
+  <div class="cert-modal" id="cert-modal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="cert-modal-title">
+    <div class="cert-modal__backdrop" data-cert-close></div>
+    <div class="cert-modal__dialog">
+      <div class="cert-modal__header">
+        <h3 class="cert-modal__title" id="cert-modal-title">Certificate</h3>
+        <div class="cert-modal__actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="cert-modal__open" id="cert-modal-link">
+            Open Full Image <i class="ri-external-link-line"></i>
+          </a>
+          <button type="button" class="cert-modal__close" id="cert-modal-close" aria-label="Close certificate preview"
+            data-cert-close>
+            <i class="ri-close-line"></i>
+          </button>
+        </div>
+      </div>
+      <div class="cert-modal__body">
+        <img src="" alt="Certificate preview" class="cert-modal__img" id="cert-modal-img" />
+      </div>
+    </div>
+  </div>
 
   <!-- SCROLLREVEAL -->
   <script src="https://cdn.jsdelivr.net/npm/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
