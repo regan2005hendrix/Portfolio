@@ -964,29 +964,40 @@ const scrollActive = () => {
 };
 window.addEventListener("scroll", scrollActive);
 
-/*=============== CUSTOM CURSOR ===============*/
-const cursor = document.querySelector(".cursor");
-if (cursor) {
-  let mouseX = -100;
-  let mouseY = -100;
+/*=============== PIXEL CURSOR CLICK ANIMATION ===============*/
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!prefersReducedMotion) {
+  const PIXEL_COLORS = ["#ff9ed2", "#ffe3b3", "#d59bff", "#38f2cf", "#9b5de5", "#ff8b94"];
 
-  const cursorMove = () => {
-    cursor.style.left = `${mouseX}px`;
-    cursor.style.top = `${mouseY}px`;
-    cursor.style.transform = "translate(-50%, -50%)";
-    requestAnimationFrame(cursorMove);
-  };
+  document.addEventListener("pointerdown", (e) => {
+    if (e.pointerType === "touch" || e.button !== 0) return;
 
-  document.addEventListener("mousemove", (e) => {
-    mouseX = e.clientX;
-    mouseY = e.clientY;
-  });
+    const isInteractive = Boolean(
+      e.target.closest("a, button, [role='button'], .swiper-pagination-bullet")
+    );
+    const burst = document.createElement("div");
+    burst.className = isInteractive
+      ? "pixel-click-burst pixel-click-burst--action"
+      : "pixel-click-burst";
+    burst.style.left = `${e.clientX}px`;
+    burst.style.top = `${e.clientY}px`;
 
-  cursorMove();
+    const count = isInteractive ? 8 : 6;
+    const radius = isInteractive ? 30 : 22;
 
-  document.querySelectorAll("a, button").forEach((item) => {
-    item.addEventListener("mouseover", () => cursor.classList.add("hide-cursor"));
-    item.addEventListener("mouseleave", () => cursor.classList.remove("hide-cursor"));
+    for (let i = 0; i < count; i++) {
+      const angle = (Math.PI * 2 * i) / count + (Math.random() * 0.35 - 0.175);
+      const dist = radius * (0.7 + Math.random() * 0.55);
+      const dot = document.createElement("span");
+      dot.className = "pixel-click-dot";
+      dot.style.backgroundColor = PIXEL_COLORS[i % PIXEL_COLORS.length];
+      dot.style.setProperty("--dx", `${Math.round(Math.cos(angle) * dist)}px`);
+      dot.style.setProperty("--dy", `${Math.round(Math.sin(angle) * dist)}px`);
+      burst.appendChild(dot);
+    }
+
+    document.body.appendChild(burst);
+    setTimeout(() => burst.remove(), 500);
   });
 }
 

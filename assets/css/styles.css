@@ -277,30 +277,63 @@ img {
   z-index: -1;
 }
 
-/* Custom Cursor */
-.cursor {
+/* Custom Pixel Cursor & Click Animation */
+html,
+body {
+  cursor: url("../img/cursor-arrow.png") 4 4, auto;
+}
+
+a,
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"],
+.work__button,
+.services__button,
+.swiper-pagination-bullet,
+.achievements__card--clickable,
+.cert-modal__close,
+.cert-modal__open,
+.contact__button,
+.projects__button,
+.projects__repo-link,
+.projects__hover-url {
+  cursor: url("../img/cursor-hand.png") 4 4, pointer !important;
+}
+
+.pixel-click-burst {
   position: fixed;
   left: 0;
   top: 0;
-  z-index: 9999;
-  width: 50px;
-  height: 50px;
-  background-color: var(--first-color-light);
-  border-radius: 50%;
-  box-shadow: 0 0 30px var(--first-color);
-  mix-blend-mode: difference;
-  pointer-events: none;
-  transition:
-    transform 0.2s ease-out,
-    left 0.2s ease-out,
-    top 0.2s ease-out,
-    width 0.3s,
-    height 0.3s;
-}
-
-.hide-cursor {
   width: 0;
   height: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.pixel-click-dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  transform: translate(-50%, -50%);
+  animation: pixelClickBurst 0.46s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.pixel-click-burst--action .pixel-click-dot {
+  width: 7px;
+  height: 7px;
+}
+
+@keyframes pixelClickBurst {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(0.25);
+  }
 }
 
 /* Header & Nav */
@@ -1901,7 +1934,16 @@ img {
 }
 
 @media (pointer: coarse) {
-  .cursor {
+  html,
+  body,
+  a,
+  button {
+    cursor: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pixel-click-burst {
     display: none;
   }
 }
