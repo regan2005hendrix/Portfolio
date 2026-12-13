@@ -524,7 +524,7 @@ const initAiRoamers = () => {
     ".home__social",
     ".home__cv",
     ".about__data",
-    ".about__image",
+    ".about__hobbies",
     ".projects__card",
     ".work__tabs",
     ".work__card",
@@ -840,7 +840,6 @@ if (typeof Swiper !== "undefined") {
     loop: true,
     spaceBetween: 24,
     slidesPerView: "auto",
-    grabCursor: true,
     speed: 600,
     pagination: {
       el: ".swiper-pagination",
@@ -1019,7 +1018,26 @@ if (typeof ScrollReveal !== "undefined") {
   sr.reveal(".home__info", { delay: 280, origin: "bottom" });
   sr.reveal(".home__social, .home__cv", { delay: 320 });
   sr.reveal(".about__data", { origin: "left" });
-  sr.reveal(".about__image", { origin: "right" });
+  sr.reveal(".about__hobbies", { origin: "right" });
+}
+
+/*=============== HOBBIES INTERACTIVE PANEL ===============*/
+const hobbyCards = document.querySelectorAll(".hobby-card");
+const hobbyStatusText = document.getElementById("hobby-status-text");
+
+if (hobbyCards.length && hobbyStatusText) {
+  const activateHobby = (card) => {
+    hobbyCards.forEach((item) => item.classList.remove("is-active"));
+    card.classList.add("is-active");
+    if (card.dataset.hobbyStatus) {
+      hobbyStatusText.textContent = card.dataset.hobbyStatus;
+    }
+  };
+
+  hobbyCards.forEach((card) => {
+    card.addEventListener("mouseenter", () => activateHobby(card));
+    card.addEventListener("click", () => activateHobby(card));
+  });
 }
 
 /*=============== CERTIFICATE MODAL VIEWER ===============*/

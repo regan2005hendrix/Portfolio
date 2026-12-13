@@ -122,10 +122,60 @@
           </a>
         </div>
 
-        <div class="about__image">
+        <div class="about__hobbies" id="about-hobbies">
           <div class="blob-animate"></div>
           <div class="blob-animate"></div>
-          <img src="assets/img/about-visual.svg" alt="Code architecture illustration" class="about__profile" />
+
+          <div class="hobbies__panel">
+            <div class="hobbies__header">
+              <span class="hobbies__pill">
+                <span class="hobbies__dot" aria-hidden="true"></span>
+                Beyond Code · Sample Data
+              </span>
+              <h3 class="hobbies__heading">
+                Hobbies &amp; <span>Interests</span>
+              </h3>
+            </div>
+
+            <div class="hobbies__grid">
+              <button type="button" class="hobby-card is-active"
+                data-hobby-status="Designing micro-interactions, retro game vibes, and clean UI.">
+                <span class="hobby-card__icon"><i class="ri-palette-line"></i></span>
+                <span class="hobby-card__title">UI &amp; Pixel Craft</span>
+                <span class="hobby-card__desc">Micro-interactions, retro game aesthetics &amp; clean layouts.</span>
+              </button>
+
+              <button type="button" class="hobby-card"
+                data-hobby-status="Unwinding with story-driven RPGs, indie games, and pixel worlds.">
+                <span class="hobby-card__icon"><i class="ri-gamepad-line"></i></span>
+                <span class="hobby-card__title">Gaming &amp; Worlds</span>
+                <span class="hobby-card__desc">Story-driven RPGs, indie games &amp; creative level design.</span>
+              </button>
+
+              <button type="button" class="hobby-card"
+                data-hobby-status="Late-night builds fueled by synthwave, lo-fi & chillhop playlists.">
+                <span class="hobby-card__icon"><i class="ri-headphone-line"></i></span>
+                <span class="hobby-card__title">Music &amp; Lo-Fi</span>
+                <span class="hobby-card__desc">Deep focus sessions with synthwave &amp; chillhop beats.</span>
+              </button>
+
+              <button type="button" class="hobby-card"
+                data-hobby-status="Tinkering with AI agents, rapid prototypes & weekend experiments.">
+                <span class="hobby-card__icon"><i class="ri-sparkling-line"></i></span>
+                <span class="hobby-card__title">AI &amp; Side Quests</span>
+                <span class="hobby-card__desc">Testing AI workflows &amp; building weekend prototypes.</span>
+              </button>
+            </div>
+
+            <div class="hobbies__status" aria-live="polite">
+              <span class="hobbies__eq" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </span>
+              <span class="hobbies__status-text" id="hobby-status-text">
+                Designing micro-interactions, retro game vibes, and clean UI.
+              </span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
