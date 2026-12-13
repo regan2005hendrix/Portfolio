@@ -638,34 +638,9 @@ input[type="submit"],
 
 .hobbies__header {
   display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  margin-bottom: 1.25rem;
-}
-
-.hobbies__pill {
-  display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  width: fit-content;
-  padding: 0.3rem 0.75rem;
-  border-radius: 999px;
-  background-color: hsla(340, 80%, 76%, 0.14);
-  border: 1px solid hsla(340, 80%, 76%, 0.35);
-  color: var(--sakura-color);
-  font-size: var(--smaller-font-size);
-  font-weight: var(--font-semi-bold);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.hobbies__dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background-color: var(--first-color-light);
-  box-shadow: 0 0 8px var(--first-color);
-  animation: hobbyPulse 1.8s ease-in-out infinite;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
 }
 
 .hobbies__heading {
@@ -682,6 +657,7 @@ input[type="submit"],
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.9rem;
+  align-items: start;
 }
 
 .hobby-card {
@@ -698,23 +674,10 @@ input[type="submit"],
   color: var(--text-color);
   overflow: hidden;
   transition:
-    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.3s,
     background-color 0.3s,
     box-shadow 0.3s;
-  animation: hobbyFloat 4.6s ease-in-out infinite;
-}
-
-.hobby-card:nth-child(2) {
-  animation-delay: -1.1s;
-}
-
-.hobby-card:nth-child(3) {
-  animation-delay: -2.2s;
-}
-
-.hobby-card:nth-child(4) {
-  animation-delay: -3.3s;
 }
 
 .hobby-card::after {
@@ -733,16 +696,24 @@ input[type="submit"],
 }
 
 .hobby-card:hover::after,
-.hobby-card.is-active::after {
+.hobby-card.is-open::after {
   transform: translateX(120%);
 }
 
 .hobby-card:hover,
-.hobby-card.is-active {
-  transform: translateY(-4px);
+.hobby-card.is-open {
+  transform: translateY(-3px);
   border-color: var(--first-color);
   background: hsla(175, 36%, 14%, 0.95);
   box-shadow: 0 10px 24px hsla(162, 64%, 44%, 0.18);
+}
+
+.hobby-card__top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.15rem;
 }
 
 .hobby-card__icon {
@@ -761,11 +732,43 @@ input[type="submit"],
   color: var(--first-color-light);
   font-size: 1.15rem;
   transition: transform 0.3s ease, color 0.3s ease;
+  animation: hobbyIconBob 3.6s ease-in-out infinite;
+}
+
+.hobby-card:nth-child(2) .hobby-card__icon {
+  animation-delay: -0.9s;
+}
+
+.hobby-card:nth-child(3) .hobby-card__icon {
+  animation-delay: -1.8s;
+}
+
+.hobby-card:nth-child(4) .hobby-card__icon {
+  animation-delay: -2.7s;
 }
 
 .hobby-card:hover .hobby-card__icon,
-.hobby-card.is-active .hobby-card__icon {
-  transform: translateY(-2px) rotate(-6deg) scale(1.06);
+.hobby-card.is-open .hobby-card__icon {
+  transform: scale(1.08) rotate(-6deg);
+  color: var(--sakura-color);
+}
+
+.hobby-card__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid hsla(162, 64%, 54%, 0.25);
+  color: var(--first-color-light);
+  font-size: 0.9rem;
+  transition: transform 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.hobby-card.is-open .hobby-card__toggle {
+  transform: rotate(45deg);
+  border-color: var(--sakura-color);
   color: var(--sakura-color);
 }
 
@@ -783,76 +786,38 @@ input[type="submit"],
   color: var(--text-color);
 }
 
-.hobbies__status {
-  margin-top: 1.1rem;
-  padding: 0.65rem 0.9rem;
-  border-radius: 1rem;
-  background-color: hsla(180, 40%, 6%, 0.8);
-  border: 1px solid hsla(162, 64%, 54%, 0.22);
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-}
-
-.hobbies__eq {
-  display: inline-flex;
-  align-items: flex-end;
-  gap: 2.5px;
-  height: 14px;
-  flex-shrink: 0;
-}
-
-.hobbies__eq span {
-  width: 3px;
-  height: 6px;
-  border-radius: 2px;
-  background-color: var(--first-color-light);
-  animation: hobbyEq 0.95s ease-in-out infinite alternate;
-}
-
-.hobbies__eq span:nth-child(2) {
-  animation-delay: 0.25s;
-  background-color: var(--sakura-color);
-}
-
-.hobbies__eq span:nth-child(3) {
-  animation-delay: 0.5s;
-}
-
-.hobbies__status-text {
+.hobby-card__more {
+  display: block;
   font-size: var(--smaller-font-size);
+  line-height: 1.45;
   color: var(--title-color);
-  line-height: 1.35;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  border-top: 1px solid transparent;
+  transition:
+    max-height 0.35s ease,
+    opacity 0.3s ease,
+    padding-top 0.3s ease,
+    margin-top 0.3s ease,
+    border-color 0.3s ease;
 }
 
-@keyframes hobbyFloat {
+.hobby-card.is-open .hobby-card__more {
+  max-height: 160px;
+  opacity: 1;
+  margin-top: 0.35rem;
+  padding-top: 0.5rem;
+  border-top-color: hsla(162, 64%, 54%, 0.22);
+}
+
+@keyframes hobbyIconBob {
   0%,
   100% {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-4px);
-  }
-}
-
-@keyframes hobbyPulse {
-  0%,
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.5;
-    transform: scale(0.8);
-  }
-}
-
-@keyframes hobbyEq {
-  0% {
-    height: 4px;
-  }
-  100% {
-    height: 14px;
+    transform: translateY(-3px);
   }
 }
 
@@ -863,9 +828,7 @@ input[type="submit"],
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hobby-card,
-  .hobbies__dot,
-  .hobbies__eq span {
+  .hobby-card__icon {
     animation: none;
   }
 }

@@ -1023,20 +1023,20 @@ if (typeof ScrollReveal !== "undefined") {
 
 /*=============== HOBBIES INTERACTIVE PANEL ===============*/
 const hobbyCards = document.querySelectorAll(".hobby-card");
-const hobbyStatusText = document.getElementById("hobby-status-text");
 
-if (hobbyCards.length && hobbyStatusText) {
-  const activateHobby = (card) => {
-    hobbyCards.forEach((item) => item.classList.remove("is-active"));
-    card.classList.add("is-active");
-    if (card.dataset.hobbyStatus) {
-      hobbyStatusText.textContent = card.dataset.hobbyStatus;
-    }
-  };
-
+if (hobbyCards.length) {
   hobbyCards.forEach((card) => {
-    card.addEventListener("mouseenter", () => activateHobby(card));
-    card.addEventListener("click", () => activateHobby(card));
+    card.addEventListener("click", () => {
+      const willOpen = !card.classList.contains("is-open");
+      hobbyCards.forEach((item) => {
+        item.classList.remove("is-open");
+        item.setAttribute("aria-expanded", "false");
+      });
+      if (willOpen) {
+        card.classList.add("is-open");
+        card.setAttribute("aria-expanded", "true");
+      }
+    });
   });
 }
 
