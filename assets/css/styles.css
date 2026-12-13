@@ -760,16 +760,19 @@ input[type="submit"],
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  border: 1px solid hsla(162, 64%, 54%, 0.25);
-  color: var(--first-color-light);
+  border: 1px solid hsla(340, 75%, 80%, 0.35);
+  color: var(--sakura-color);
   font-size: 0.9rem;
-  transition: transform 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  opacity: 0;
+  visibility: hidden;
+  transform: scale(0.75);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
 }
 
 .hobby-card.is-open .hobby-card__toggle {
-  transform: rotate(45deg);
-  border-color: var(--sakura-color);
-  color: var(--sakura-color);
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
 }
 
 .hobby-card__title {
