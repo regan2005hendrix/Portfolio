@@ -2162,3 +2162,44 @@ input[type="submit"],
     display: none;
   }
 }
+
+/* Keep mobile navigation targets clear of the fixed, stacked header. */
+@media screen and (max-width: 767px) {
+  #about,
+  #projects,
+  #contact {
+    scroll-margin-top: 6rem;
+  }
+
+  /* Put the download in the reading order beneath the hero title. */
+  .home {
+    padding-bottom: 1.5rem;
+  }
+
+  .home__info {
+    position: relative;
+    bottom: auto;
+    margin-block-start: -4.75rem;
+  }
+
+  .home__cv {
+    position: relative;
+    inset: auto;
+    rotate: none;
+    justify-self: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.625rem 1.25rem;
+    border: 2px solid var(--first-color);
+    border-radius: 4rem;
+    background: var(--body-color);
+    color: var(--title-color);
+    font-size: 1rem;
+    box-shadow: 0 0.3rem 1.25rem hsla(var(--hue), 60%, 64%, 0.25);
+  }
+
+  .home__cv:focus-visible {
+    outline: 2px solid var(--title-color);
+    outline-offset: 3px;
+  }
+}
