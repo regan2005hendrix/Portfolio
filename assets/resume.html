@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume — Regan Hendrix</title>
+    <title>Résumé | Regan Hendriques</title>
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
     <style>
       body {
@@ -19,62 +19,61 @@
       .meta { color: #9fc2b9; margin-bottom: 2rem; }
       section { margin-bottom: 1.75rem; border-top: 1px solid #16363a; padding-top: 1rem; }
       a { color: #f5a9c4; }
+    * { box-sizing: border-box; }
+      body { margin: 0 auto; padding: clamp(1.125rem, 5vw, 2.5rem); overflow-wrap: anywhere; }
+      h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+      h2 { font-size: 1.25rem; }
+      h3, ul { margin: .2rem 0; }
+      ul { padding-left: 1.2rem; }
+      li + li { margin-top: .25rem; }
+      article + article { margin-top: 1rem; }
+      .detail, .contacts { color: #a8c9c0; font-weight: normal; }
+      .detail { display: block; font-size: .95rem; }
+      .contacts { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+      a:focus-visible { outline: 2px solid #3dd4a7; outline-offset: 3px; }
+      @media (min-width: 38rem) { .detail { display: inline; margin-left: .35rem; } }
+      @media print {
+        body { max-width: none; padding: 0; background: white; color: black; font-size: 9pt; line-height: 1.25; }
+        h1 { font-size: 24pt; } h2 { font-size: 11pt; } h3 { font-size: 10pt; }
+        h1, h2, a, .detail, .contacts { color: #173f3b; }
+        section { margin-bottom: .5rem; padding-top: .3rem; border-color: #999; }
+        article { break-inside: avoid; } article + article { margin-top: .4rem; }
+        footer { display: none; }
+      }
     </style>
   </head>
   <body>
-    <h1>Regan Hendrix — Full Stack Developer</h1>
-    <p class="meta">
-      <a href="mailto:regan2005hendrix@gmail.com">regan2005hendrix@gmail.com</a>
-      <a href="https://github.com/regan2005hendrix" target="_blank" rel="noopener noreferrer">github.com/regan2005hendrix</a> &bull;
-      <a href="https://www.linkedin.com/in/regan-hendriques" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </p>
-
-    <section>
-      <h2>Shipped Projects</h2>
-      <ul>
-        <li>
-          <strong>DocuCite:</strong> Multi-user grounded RAG workspace supporting PDF, Excel, CSV, Word, TXT, and Markdown uploads with clickable row-level and excerpt citations (Python, FastAPI, React, Vite, Supabase Postgres &amp; pgvector).
-          <a href="https://docucite-rag.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/DOCUCITE" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>FASOO:</strong> Gourmet cloud kitchens and on-demand food delivery platform with storefront ordering, Supabase authentication, delivery partner workflows, and Sanity CMS (Next.js 16, React 19, TypeScript, Tailwind CSS).
-          <a href="https://fasoofood.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/FASOO" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>Bill Splitter (Tabby):</strong> Interactive Quick Split and Firebase-backed shared trip ledger with real-time balances and shareable payment verification links (JavaScript, HTML5, CSS3, Firebase Auth &amp; Firestore).
-          <a href="https://bill-splitter-one-chi.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/BILL-SPLITTER" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>Task Tracker:</strong> Task, complaint, and meeting tracker for societies, clubs, and small teams with Google OAuth, group invitations, deadlines, and assignee updates (JavaScript, PL/pgSQL, CSS3).
-          <a href="https://tasktracker-workspace.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/TASK-TRACKER" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>MoneyQuick Loan Readiness:</strong> Full-stack loan-readiness evaluation web application with Vite client, Express server, document uploads, and automated email workflows (TypeScript, React 19, Express 5, Supabase, Firebase).
-          <a href="https://moneyquick-loan-readiness.vercel.app" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/moneyquick-loan-readiness" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>Read Easier:</strong> Free Chrome accessibility extension offering adjustable typography, color contrast controls, pointer guide, and read-aloud support for dense web pages (JavaScript, Chrome Extension APIs, HTML5).
-          <a href="https://read-easier.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer">Website</a> &middot;
-          <a href="https://github.com/regan2005hendrix/Read-Easier" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-        <li>
-          <strong>3D Real Estate Website:</strong> Interactive 3D real estate showcase for OZONE New York and BREEZE Bandra with property switching, floor selection, residence &amp; outlook previews, amenity scenes, and skyline lighting controls (HTML5, CSS3, JavaScript, Canvas).
-          <a href="https://ozone-new-york-412.mysticchalet8.chatgpt.site/" target="_blank" rel="noopener noreferrer">Live</a> &middot;
-          <a href="https://github.com/regan2005hendrix/Real-Estate" target="_blank" rel="noopener noreferrer">Repo</a>
-        </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Core Stack &amp; Tools</h2>
-      <p>TypeScript, JavaScript, Python, React 19, Next.js 16, FastAPI, Express 5, Tailwind CSS, HTML5, CSS3, Supabase (Postgres &amp; pgvector), Firebase &amp; Cloud Firestore, PL/pgSQL, Shopify, Sanity CMS, Chrome Extensions, Google OAuth, Vercel.</p>
-    </section>
-
-    <p><a href="../index.html">&larr; Back to Portfolio</a></p>
+<main>
+<header><h1>Regan Hendriques</h1>
+<p class="contacts"><span>Mumbai, India</span><a href="mailto:regan2005hendrix@gmail.com">Email</a><a href="https://github.com/regan2005hendrix">GitHub</a><a href="https://www.linkedin.com/in/regan-hendriques">LinkedIn</a></p></header>
+<section>
+  <h2>Summary</h2>
+  <p>Information Technology graduate focused on building <strong>web applications</strong> that solve real-world problems. I plan product workflows and turn complex requirements into clear experiences. My projects span food delivery, <strong>RAG</strong>-based document search, <strong>team coordination</strong>, and shared expense management. I have used <strong>Gen AI</strong> in my projects and have working knowledge of <strong>LLMs</strong>, <strong>AI agents</strong>, and <strong>agentic AI</strong> workflows. I take ideas from <strong>design</strong> through <strong>deployment</strong>.</p>
+</section>
+<section>
+  <h2>Work Experience</h2>
+  <h3>Bombay Design Center <span class="detail">Mumbai, Maharashtra · Aug 2026–Present</span></h3><p>Content Management &amp; Shopify (Intern) · <a href="https://www.vipbags.com/">VIP Bags</a></p><ul><li>Managed Shopify product content for VIP Bags, including bulk uploads, product data and navigation menu updates, while becoming familiar with the store’s theme and template structure.</li><li>Prepared and published website content updates through CMS workflows, checking product details and page presentation before release.</li><li>Gained exposure to Strapi content workflows and learned how front-end layout updates are planned, implemented, and deployed.</li></ul>
+</section>
+<section>
+  <h2>Projects</h2>
+  <article><h3>FASOO <span class="detail">Full-Stack Food Ordering Platform</span></h3><ul><li>Built a customer ordering platform with Next.js, TypeScript, Supabase/PostgreSQL, and Sanity CMS; implemented menu management, server-side bill calculation, live order tracking, and rider dispatch.</li><li>Integrated Razorpay payment verification and COD flows; developed separate customer, delivery partner, and admin workflows with role-aware access and order management.</li></ul><a href="https://fasoofood.vercel.app/" aria-label="View the FASOO live project">View live project</a></article>
+  <article><h3>DocuCite <span class="detail">React Document Q&amp;A (RAG)</span></h3><ul><li>Built a RAG-based document Q&amp;A app with React and FastAPI that searches PDF, Excel, CSV, and Word files and supports answers with clickable citations to source rows and passages.</li><li>Used Supabase pgvector and Gemini embeddings to retrieve relevant content; added OCR for scanned PDFs, private user documents, and handling for spreadsheet questions.</li></ul><a href="https://docucite-rag.vercel.app/" aria-label="View the DocuCite live project">View live project</a></article>
+  <article><h3>Task Tracker <span class="detail">Team Tasks and Complaint Management</span></h3><ul><li>Developed a React and Supabase app for team tasks, society complaints, and meetings, with role-based permissions, Realtime updates, private photo evidence, and status history.</li><li>Added reporter-verified complaint closure, task handoffs, and automated Gmail reminders through Google Apps Script.</li></ul><a href="https://tasktracker-workspace.vercel.app/" aria-label="View the Task Tracker live project">View live project</a></article>
+  <article><h3>Bill Splitter <span class="detail">Offline-Capable Expense PWA</span></h3><ul><li>Engineered an itemized bill-splitting calculator with proportional tax, tips, discounts, and rounding; built a trip ledger that reduces the number of settlement transfers.</li><li>Added in-browser receipt OCR with Tesseract.js, offline support through a service worker, and direct payment QR links; supported optional Firebase sync.</li></ul><a href="https://bill-splitter-one-chi.vercel.app/" aria-label="View the Bill Splitter live project">View live project</a></article>
+</section>
+<section>
+  <h2>Skills</h2>
+  <ul><li><strong>Frontend:</strong> TypeScript, JavaScript, React, Next.js, HTML5, CSS3</li><li><strong>Backend &amp; APIs:</strong> Python, FastAPI, Node.js, REST APIs, Vercel Serverless Functions</li><li><strong>Data &amp; Services:</strong> PostgreSQL, Supabase, pgvector, Firebase, Shopify, Strapi, Sanity CMS, Razorpay</li><li><strong>AI &amp; Tools:</strong> Gemini APIs, OCR, Git, GitHub, VS Code, Antigravity, Codex, Claude Code</li></ul>
+</section>
+<section>
+  <h2>Education</h2>
+  <ul><li>B.Sc. Information Technology | Abhinav Degree College, Thane · 2023–2026</li><li>HSC | St. Rocks College, Borivali | Maharashtra State Board · 2022–2023</li><li>SSC | Our Lady of Nazareth High School | Maharashtra State Board · 2020–2021</li></ul>
+</section>
+<section>
+  <h2>Interests</h2>
+  <ul><li>Finding everyday problems, understanding why they happen, and building practical ways to solve them.</li><li>Exploring new technology and learning how AI, web interfaces, and product workflows fit together.</li><li>Playing football, table tennis, and chess; swimming.</li></ul>
+</section>
+<footer><a href="../">&larr; Back to portfolio</a></footer>
+</main>
   </body>
 </html>
