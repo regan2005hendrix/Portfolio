@@ -435,6 +435,8 @@ input[type="submit"],
   height: 250px;
   bottom: 0;
   justify-self: center;
+  opacity: 0.26;
+  animation: none;
 }
 
 .home__profile {
