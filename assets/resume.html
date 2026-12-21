@@ -33,12 +33,17 @@
       a:focus-visible { outline: 2px solid #3dd4a7; outline-offset: 3px; }
       @media (min-width: 38rem) { .detail { display: inline; margin-left: .35rem; } }
       @media print {
-        body { max-width: none; padding: 0; background: white; color: black; font-size: 9pt; line-height: 1.25; }
+        body { max-width: none; padding: 0; background: white; color: black; font-size: 8.5pt; line-height: 1.15; }
         h1 { font-size: 24pt; } h2 { font-size: 11pt; } h3 { font-size: 10pt; }
         h1, h2, a, .detail, .contacts { color: #173f3b; }
-        section { margin-bottom: .5rem; padding-top: .3rem; border-color: #999; }
-        article { break-inside: avoid; } article + article { margin-top: .4rem; }
+        section { margin-bottom: .25rem; padding-top: .15rem; border-color: #999; }
+        article { break-inside: avoid; } article + article { margin-top: .3rem; }
+        li + li { margin-top: .15rem; }
         footer { display: none; }
+        h1 { margin: 0 0 .25rem; }
+        h2 { margin: .4rem 0 .15rem; }
+        p { margin: .3rem 0; }
+        .detail, .contacts { font-size: 8.5pt; }
       }
     </style>
   </head>
@@ -48,7 +53,7 @@
 <p class="contacts"><span>Mumbai, India</span><a href="mailto:regan2005hendrix@gmail.com">Email</a><a href="https://github.com/regan2005hendrix">GitHub</a><a href="https://www.linkedin.com/in/regan-hendriques">LinkedIn</a></p></header>
 <section>
   <h2>Summary</h2>
-  <p>Information Technology graduate focused on building <strong>web applications</strong> that solve real-world problems. I plan product workflows and turn complex requirements into clear experiences. My projects span food delivery, <strong>RAG</strong>-based document search, <strong>team coordination</strong>, and shared expense management. I have used <strong>Gen AI</strong> in my projects and have working knowledge of <strong>LLMs</strong>, <strong>AI agents</strong>, and <strong>agentic AI</strong> workflows. I take ideas from <strong>design</strong> through <strong>deployment</strong>.</p>
+  <p>Information Technology graduate focused on building <strong>web applications</strong> that solve real-world problems. I plan product workflows and turn complex requirements into clear experiences. My projects span nutrition tracking, food delivery, <strong>RAG</strong>-based document search, <strong>team coordination</strong>, and shared expense management. I have used <strong>Gen AI</strong> in my projects and have working knowledge of <strong>LLMs</strong>, <strong>AI agents</strong>, and <strong>agentic AI</strong> workflows. I take ideas from <strong>design</strong> through <strong>deployment</strong>.</p>
 </section>
 <section>
   <h2>Work Experience</h2>
@@ -56,6 +61,7 @@
 </section>
 <section>
   <h2>Projects</h2>
+  <article><h3>NutriTrac <span class="detail">Nutrition Tracker &amp; AI Food Scanner</span></h3><ul><li>Built a responsive nutrition workspace with HTML, CSS, JavaScript, Firebase Auth, and Firestore for daily calories, macros, hydration, meal history, and weight tracking.</li><li>Integrated Gemini food-photo estimates through an authenticated Vercel serverless proxy; added personalized onboarding and weekly, monthly, and yearly statistics with explicit missing-data states.</li></ul><a href="https://nutritrac.in/" aria-label="View the NutriTrac live project">View live project</a></article>
   <article><h3>FASOO <span class="detail">Full-Stack Food Ordering Platform</span></h3><ul><li>Built a customer ordering platform with Next.js, TypeScript, Supabase/PostgreSQL, and Sanity CMS; implemented menu management, server-side bill calculation, live order tracking, and rider dispatch.</li><li>Integrated Razorpay payment verification and COD flows; developed separate customer, delivery partner, and admin workflows with role-aware access and order management.</li></ul><a href="https://fasoofood.vercel.app/" aria-label="View the FASOO live project">View live project</a></article>
   <article><h3>DocuCite <span class="detail">React Document Q&amp;A (RAG)</span></h3><ul><li>Built a RAG-based document Q&amp;A app with React and FastAPI that searches PDF, Excel, CSV, and Word files and supports answers with clickable citations to source rows and passages.</li><li>Used Supabase pgvector and Gemini embeddings to retrieve relevant content; added OCR for scanned PDFs, private user documents, and handling for spreadsheet questions.</li></ul><a href="https://docucite-rag.vercel.app/" aria-label="View the DocuCite live project">View live project</a></article>
   <article><h3>Task Tracker <span class="detail">Team Tasks and Complaint Management</span></h3><ul><li>Developed a React and Supabase app for team tasks, society complaints, and meetings, with role-based permissions, Realtime updates, private photo evidence, and status history.</li><li>Added reporter-verified complaint closure, task handoffs, and automated Gmail reminders through Google Apps Script.</li></ul><a href="https://tasktracker-workspace.vercel.app/" aria-label="View the Task Tracker live project">View live project</a></article>

@@ -16,6 +16,7 @@ Personal portfolio website for **Regan Hendrix**, built with vanilla HTML, CSS, 
 
 | Project | Stack | Live App | Repository |
 | --- | --- | --- | --- |
+| **NutriTrac** | HTML5, CSS3, JavaScript, Firebase, Gemini API | [nutritrac.in](https://nutritrac.in/) | [Nutritrack](https://github.com/regan2005hendrix/Nutritrack) |
 | **DocuCite** | Python, FastAPI, React, pgvector | [docucite-rag.vercel.app](https://docucite-rag.vercel.app/) | [DOCUCITE](https://github.com/regan2005hendrix/DOCUCITE) |
 | **FASOO** | Next.js 16, Supabase, Sanity CMS | [fasoofood.vercel.app](https://fasoofood.vercel.app/) | [FASOO](https://github.com/regan2005hendrix/FASOO) |
 | **Bill Splitter (Tabby)** | JavaScript, HTML5, CSS3, Firebase & Firestore | [bill-splitter-one-chi.vercel.app](https://bill-splitter-one-chi.vercel.app) | [BILL-SPLITTER](https://github.com/regan2005hendrix/BILL-SPLITTER) |
